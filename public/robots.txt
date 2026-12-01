@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://worldiptv-test24.vercel.app/sitemap.xml
